@@ -3,40 +3,40 @@
 "pypi:esptool" = "5.7.0"
 
 [tasks.build]
-description = "Собрать метеостанцию с OLED"
+description = "Build the weather station with OLED support"
 run = "pio run -e h2"
 
 [tasks.test]
-description = "Проверить датчики, историю, ручку и кнопку без платы"
+description = "Test sensors, history, dial and button on the host"
 run = "sh tools/test.sh"
 
 [tasks.check]
-description = "Проверить измерения, кнопку и собрать прошивку"
+description = "Test and build the firmware"
 depends = ["test", "build"]
 
 [tasks.ports]
-description = "Найти последовательные порты"
+description = "List serial ports"
 run = "pio device list"
 
 [tasks.info]
-description = "Определить чип и flash без записи (перезапустит плату)"
+description = "Read the chip and flash IDs without writing (resets the board)"
 usage = 'arg "<port>"'
 run = 'esptool --port "$usage_port" flash-id'
 
 [tasks.upload]
-description = "Собрать и записать прошивку на выбранную плату"
+description = "Build and flash the selected board"
 usage = 'arg "<port>"'
 run = 'pio run -e h2 -t upload --upload-port "$usage_port"'
 
 [tasks.monitor]
-description = "Открыть USB-монитор на 115200 бод"
+description = "Open the USB monitor at 115200 baud"
 usage = 'arg "<port>"'
 run = 'pio device monitor --baud 115200 --port "$usage_port"'
 
 [tasks.index]
-description = "Обновить базу команд для clangd в Zed"
+description = "Refresh the clangd compilation database for Zed"
 run = "python3 tools/index.py"
 
 [tasks.diagnostics]
-description = "Собрать прежнюю проверку I²C и кнопки"
+description = "Build the I²C and button diagnostic firmware"
 run = "pio run -e diagnostics"

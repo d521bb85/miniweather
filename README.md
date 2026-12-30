@@ -1,46 +1,46 @@
 # miniweather
 
-Настольная метеостанция на ESP32-H2 Super Mini. Ручка выбирает крупное показание, стрелка показывает тренд. История за последний час хранится в ОЗУ.
+A desktop weather station built around the ESP32-H2 Super Mini. Turn the dial to select a reading. An arrow shows its trend. The station keeps the last hour of readings in RAM.
 
-![Miniweather с экраном и рифлёной ручкой](docs/A5.png)
+![Miniweather with a translucent front panel and fluted dial](docs/A6.png)
 
-[Сборка одним кадром · 30 с](docs/Miniweather-A5-30s.mp4)
+[Bambu Studio](hardware/Print/Miniweather-A6-P1S.3mf) · [STLs](hardware/STL) · [SolidCraft and STEP](hardware/CAD)
 
-## Электроника
+## Wiring
 
-| Модуль | Подключение |
+| Module | Connection |
 | --- | --- |
-| SSD1306, I²C, 128×64 | `0x3C` |
-| SCD41, CO₂ | `0x62` |
-| BME280, давление, температура и влажность | `0x76` |
-| Потенциометр, вал Ø6 мм | OUT → GPIO4 |
+| SSD1306 OLED, 128 × 64 | I²C 0x3C |
+| SCD41, CO₂ | I²C 0x62 |
+| BME280, pressure, temperature and humidity | I²C 0x76 |
+| Potentiometer, 6 mm shaft | OUT → GPIO4 |
 
-Питание через USB-C. На совместимых модулях объедини 3V3 и GND, у трёх устройств I²C ещё и SDA → GPIO10, SCL → GPIO11. Подтяжки только к 3,3 В. Спайки изолируй термоусадкой. Проверь запас тока линии 3,3 В для SCD41.
+Share 3V3 and GND across all four 3.3 V modules. Wire the three I²C modules to SDA (GPIO10) and SCL (GPIO11). Keep I²C pull-ups at 3.3 V. Check the regulator capacity for the SCD41 before powering the board over USB-C.
 
-![Схема жгута без макетной платы](docs/wiring.svg)
+![Wire colors and pin assignments for the removable front panel](docs/wiring.svg)
 
-## Корпус A5
+## Enclosure A6
 
-[Проект Bambu Studio](hardware/Print/Miniweather-A5-P1S.3mf) · [STL](hardware/STL) · [SolidCraft и STEP](hardware/CAD) · [Ориентация плат](docs/orientation.svg) · [Вид сзади](docs/Rear.png)
+Print on a P1S with a 0.4 mm nozzle and textured PEI, supports off. Plate 01 holds nine black PLA parts at 0.12 mm. Plate 02 holds the translucent gray PETG panel at 0.20 mm. Check AMS assignments before printing.
 
-P1S, сопло 0,4 мм, текстурированный PEI, без поддержек. Стол 02 — лицевая панель PETG Translucent Gray, 0,20 мм. Стол 01 — семь деталей PLA Matte Charcoal, 0,12 мм. Сверь катушки AMS перед печатью.
+![Sensor clamps, ESP32 carrier and removable front panel](docs/Open.png)
 
-![Расположение плат и прижимов](docs/Open.png)
+Use 1 mm soft insulating pads on bare PCB edges under all five clamps. Tighten evenly against the posts and check that the boards stay flat.
 
-1. До установки плат вплавь 12 втулок M2 × 4 мм, Ø3,2 по накатке. Шесть в корпус, четыре в крышку, две в лоток. Все винты DIN 912 M2 × 8.
-2. Закрепи датчики у решёток четырьмя стяжками шириной 1,8 мм. Вставь H2 в лоток разъёмом вниз, штырьками вверх. Прикрути прижим 07, задвинь лоток до задней стенки и поставь фиксатор 03.
-3. Установи OLED и потенциометр прижимами 04 и 05. Под три прижима положи мягкие изолирующие прокладки 1 мм по свободному текстолиту. Проверь посадку без прогиба и нажима на компоненты.
-4. Проверь штекер USB-C, убери провода от стоек, затяни крышку крест-накрест и надень ручку с зазором около 1 мм.
+1. Install 16 M2 × 4 mm heat-set inserts (3.2 mm OD) flush before fitting electronics. Fit ten in the [shell](docs/Chassis.png), four in the panel and two in the carrier. Use 16 DIN 912 M2 × 8 screws.
+2. Seat the [SCD41](docs/SCD41.png) on the left and [BME280](docs/BME280.png) on the right, facing the [rear vents](docs/Rear.png). Use two screws per clamp (09 and 10).
+3. Fit the H2 into carrier 02 with USB-C down and pins up. Fit clamp 07, slide the carrier to the rear and secure lock 03. Test the cable fit.
+4. Follow the [board orientation guide](docs/orientation.svg) for the OLED and dial. Fit clamps 04 and 05. Connect the harness, clear the posts and vents, then tighten the panel diagonally. Leave a 1 mm gap under the knob.
 
-## Прошивка
+## Firmware
 
-Нужны [mise](https://mise.jdx.dev/) и компилятор C++17. Из корня проекта выполни
+Install [mise](https://mise.jdx.dev/) and a C++17 compiler. From the project root run
 
 ```sh
 mise install
 mise run check
 mise run ports
-mise run upload /dev/ttyACM0  # замени на порт своей платы
+mise run upload /dev/ttyACM0  # replace with your port
 ```
 
-USB-монитор работает на 115200 бод. Команда `s` проверяет шину. Прочерки на экране означают, что данных пока нет.
+The serial monitor runs at 115200 baud. Send `s` to check the I²C bus. Dashes indicate missing readings.

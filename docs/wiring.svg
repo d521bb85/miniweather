@@ -1,18 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1460" height="892" viewBox="0 0 1460 892">
-<title>Miniweather • Проводка без макетной платы</title>
+<title>Miniweather wiring harness</title>
 <rect x="0" y="0" width="1460" height="892" rx="0" fill="#F5F5F0"/>
 <rect x="54" y="48" width="42" height="42" rx="11" fill="#B5EB42"/>
 <circle cx="75" cy="69" r="10" fill="#20302B"/>
 <text x="113" y="79" font-size="35" font-family="Arial,DejaVu Sans,sans-serif" font-weight="700" fill="#1E2524" text-anchor="start">miniweather</text>
-<text x="1400" y="74" font-size="18" font-family="Arial,DejaVu Sans,sans-serif" font-weight="700" fill="#4D5753" text-anchor="end">A5    /    ПОДКЛЮЧЕНИЕ</text>
-<text x="55" y="145" font-size="39" font-family="Arial,DejaVu Sans,sans-serif" font-weight="700" fill="#1E2524" text-anchor="start">Один жгут и съёмная панель</text>
-<text x="56" y="183" font-size="22" font-family="Arial,DejaVu Sans,sans-serif" font-weight="400" fill="#434F49" text-anchor="start">Каждая цветная строка — одна цепь. Подключай только отмеченные контакты по надписям на модулях.</text>
+<text x="1400" y="74" font-size="18" font-family="Arial,DejaVu Sans,sans-serif" font-weight="700" fill="#4D5753" text-anchor="end">A6    /    WIRING</text>
+<text x="55" y="145" font-size="39" font-family="Arial,DejaVu Sans,sans-serif" font-weight="700" fill="#1E2524" text-anchor="start">One harness and a removable front panel</text>
+<text x="56" y="183" font-size="22" font-family="Arial,DejaVu Sans,sans-serif" font-weight="400" fill="#434F49" text-anchor="start">Each colored line is one net. Connect only the marked pins. Match the labels on your own boards.</text>
 <rect x="54" y="225" width="683" height="450" rx="20" fill="#E4E7E1"/>
 <rect x="948" y="225" width="460" height="450" rx="20" fill="#E7EED6"/>
 <rect x="760" y="225" width="165" height="450" rx="20" fill="#313832"/>
-<text x="80" y="260" font-size="17" font-family="Arial,DejaVu Sans,sans-serif" font-weight="700" fill="#505952" text-anchor="start">КОРПУС</text>
-<text x="972" y="260" font-size="17" font-family="Arial,DejaVu Sans,sans-serif" font-weight="700" fill="#455232" text-anchor="start">ПЕРЕДНЯЯ ПАНЕЛЬ</text>
-<text x="842" y="260" font-size="17" font-family="Arial,DejaVu Sans,sans-serif" font-weight="700" fill="#CED6C4" text-anchor="middle">РАЗЪЁМ</text>
+<text x="80" y="260" font-size="17" font-family="Arial,DejaVu Sans,sans-serif" font-weight="700" fill="#505952" text-anchor="start">CASE</text>
+<text x="972" y="260" font-size="17" font-family="Arial,DejaVu Sans,sans-serif" font-weight="700" fill="#455232" text-anchor="start">FRONT PANEL</text>
+<text x="842" y="260" font-size="17" font-family="Arial,DejaVu Sans,sans-serif" font-weight="700" fill="#CED6C4" text-anchor="middle">PLUG</text>
 <text x="178" y="302" font-size="25" font-family="Arial,DejaVu Sans,sans-serif" font-weight="700" fill="#1E2524" text-anchor="middle">ESP32-H2</text>
 <text x="178" y="329" font-size="18" font-family="Arial,DejaVu Sans,sans-serif" font-weight="500" fill="#48544E" text-anchor="middle">Super Mini</text>
 <text x="401" y="302" font-size="25" font-family="Arial,DejaVu Sans,sans-serif" font-weight="700" fill="#1E2524" text-anchor="middle">SCD41</text>
@@ -20,11 +20,11 @@
 <text x="623" y="302" font-size="25" font-family="Arial,DejaVu Sans,sans-serif" font-weight="700" fill="#1E2524" text-anchor="middle">BME280</text>
 <text x="623" y="329" font-size="18" font-family="Arial,DejaVu Sans,sans-serif" font-weight="500" fill="#48544E" text-anchor="middle">0x76</text>
 <text x="842" y="302" font-size="25" font-family="Arial,DejaVu Sans,sans-serif" font-weight="700" fill="#FFFFFF" text-anchor="middle">5 pin</text>
-<text x="842" y="329" font-size="18" font-family="Arial,DejaVu Sans,sans-serif" font-weight="500" fill="#E0E5D9" text-anchor="middle">по желанию</text>
+<text x="842" y="329" font-size="18" font-family="Arial,DejaVu Sans,sans-serif" font-weight="500" fill="#E0E5D9" text-anchor="middle">optional</text>
 <text x="1060" y="302" font-size="25" font-family="Arial,DejaVu Sans,sans-serif" font-weight="700" fill="#1E2524" text-anchor="middle">OLED</text>
 <text x="1060" y="329" font-size="18" font-family="Arial,DejaVu Sans,sans-serif" font-weight="500" fill="#48544E" text-anchor="middle">0x3C</text>
-<text x="1295" y="302" font-size="25" font-family="Arial,DejaVu Sans,sans-serif" font-weight="700" fill="#1E2524" text-anchor="middle">Ручка</text>
-<text x="1295" y="329" font-size="18" font-family="Arial,DejaVu Sans,sans-serif" font-weight="500" fill="#48544E" text-anchor="middle">потенциометр</text>
+<text x="1295" y="302" font-size="25" font-family="Arial,DejaVu Sans,sans-serif" font-weight="700" fill="#1E2524" text-anchor="middle">Dial</text>
+<text x="1295" y="329" font-size="18" font-family="Arial,DejaVu Sans,sans-serif" font-weight="500" fill="#48544E" text-anchor="middle">potentiometer</text>
 <path d="M760 391L925 391" stroke="#C8D1CA" stroke-width="8" stroke-linecap="round"/>
 <path d="M178 391L1295 391" stroke="#C94835" stroke-width="5" stroke-linecap="round"/>
 <circle cx="178" cy="391" r="10" fill="#FAFAF7"/>
@@ -105,12 +105,12 @@
 <circle cx="1295" cy="631" r="10" fill="#FAFAF7"/>
 <circle cx="1295" cy="631" r="7" fill="#8C449D"/>
 <text x="1295" y="617" font-size="19" font-family="Arial,DejaVu Sans,sans-serif" font-weight="700" fill="#8C449D" text-anchor="middle">OUT</text>
-<text x="54" y="732" font-size="18" font-family="Arial,DejaVu Sans,sans-serif" font-weight="700" fill="#525C58" text-anchor="start">01    КОРПУС</text>
-<text x="54" y="770" font-size="21" font-family="Arial,DejaVu Sans,sans-serif" font-weight="600" fill="#1E2524" text-anchor="start">Четыре разветвления под термоусадкой.</text>
-<text x="54" y="801" font-size="20" font-family="Arial,DejaVu Sans,sans-serif" font-weight="500" fill="#1E2524" text-anchor="start">От каждого по проводу к ESP, двум датчикам</text>
-<text x="54" y="830" font-size="20" font-family="Arial,DejaVu Sans,sans-serif" font-weight="500" fill="#1E2524" text-anchor="start">и на панель. GPIO4 идёт прямо к ручке.</text>
-<text x="760" y="732" font-size="18" font-family="Arial,DejaVu Sans,sans-serif" font-weight="700" fill="#525C58" text-anchor="start">02    ПАНЕЛЬ</text>
-<text x="760" y="770" font-size="21" font-family="Arial,DejaVu Sans,sans-serif" font-weight="600" fill="#1E2524" text-anchor="start">Раздели 3V3 и GND между экраном и ручкой.</text>
-<text x="760" y="801" font-size="20" font-family="Arial,DejaVu Sans,sans-serif" font-weight="500" fill="#1E2524" text-anchor="start">Порядок 1–5 выбран для этого жгута. Отключи USB</text>
-<text x="760" y="830" font-size="20" font-family="Arial,DejaVu Sans,sans-serif" font-weight="500" fill="#1E2524" text-anchor="start">до пайки и прозвони соединения перед включением.</text>
+<text x="54" y="732" font-size="18" font-family="Arial,DejaVu Sans,sans-serif" font-weight="700" fill="#525C58" text-anchor="start">01    CASE</text>
+<text x="54" y="770" font-size="21" font-family="Arial,DejaVu Sans,sans-serif" font-weight="600" fill="#1E2524" text-anchor="start">Insulate the four splices with heat shrink.</text>
+<text x="54" y="801" font-size="20" font-family="Arial,DejaVu Sans,sans-serif" font-weight="500" fill="#1E2524" text-anchor="start">Each joins the ESP, both sensors and the panel.</text>
+<text x="54" y="830" font-size="20" font-family="Arial,DejaVu Sans,sans-serif" font-weight="500" fill="#1E2524" text-anchor="start">Run GPIO4 directly to the dial.</text>
+<text x="760" y="732" font-size="18" font-family="Arial,DejaVu Sans,sans-serif" font-weight="700" fill="#525C58" text-anchor="start">02    PANEL</text>
+<text x="760" y="770" font-size="21" font-family="Arial,DejaVu Sans,sans-serif" font-weight="600" fill="#1E2524" text-anchor="start">Share 3V3 and GND between the display and dial.</text>
+<text x="760" y="801" font-size="20" font-family="Arial,DejaVu Sans,sans-serif" font-weight="500" fill="#1E2524" text-anchor="start">Pin numbers 1–5 refer to this harness only.</text>
+<text x="760" y="830" font-size="20" font-family="Arial,DejaVu Sans,sans-serif" font-weight="500" fill="#1E2524" text-anchor="start">Unplug USB before soldering. Check continuity first.</text>
 </svg>

@@ -1,6 +1,6 @@
 [
-  { "label": "miniweather · Собрать метеостанцию с OLED", "command": "mise", "args": ["run", "build"], "cwd": "$ZED_WORKTREE_ROOT" },
-  { "label": "miniweather · Проверить измерения и кнопку", "command": "mise", "args": ["run", "test"], "cwd": "$ZED_WORKTREE_ROOT" },
-  { "label": "miniweather · Показать порты", "command": "mise", "args": ["run", "ports"], "cwd": "$ZED_WORKTREE_ROOT" },
-  { "label": "miniweather · Обновить индекс C++", "command": "mise", "args": ["run", "index"], "cwd": "$ZED_WORKTREE_ROOT" }
+  { "label": "miniweather · Build the weather station", "command": "mise", "args": ["run", "build"], "cwd": "$ZED_WORKTREE_ROOT" },
+  { "label": "miniweather · Test sensor readings and controls", "command": "mise", "args": ["run", "test"], "cwd": "$ZED_WORKTREE_ROOT" },
+  { "label": "miniweather · List serial ports", "command": "mise", "args": ["run", "ports"], "cwd": "$ZED_WORKTREE_ROOT" },
+  { "label": "miniweather · Refresh the C++ index", "command": "mise", "args": ["run", "index"], "cwd": "$ZED_WORKTREE_ROOT" }
 ]
