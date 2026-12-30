@@ -1,0 +1,42 @@
+[tools]
+"pypi:platformio" = "6.2.0"
+"pypi:esptool" = "5.7.0"
+
+[tasks.build]
+description = "Собрать метеостанцию с OLED"
+run = "pio run -e h2"
+
+[tasks.test]
+description = "Проверить датчики, историю, ручку и кнопку без платы"
+run = "sh tools/test.sh"
+
+[tasks.check]
+description = "Проверить измерения, кнопку и собрать прошивку"
+depends = ["test", "build"]
+
+[tasks.ports]
+description = "Найти последовательные порты"
+run = "pio device list"
+
+[tasks.info]
+description = "Определить чип и flash без записи (перезапустит плату)"
+usage = 'arg "<port>"'
+run = 'esptool --port "$usage_port" flash-id'
+
+[tasks.upload]
+description = "Собрать и записать прошивку на выбранную плату"
+usage = 'arg "<port>"'
+run = 'pio run -e h2 -t upload --upload-port "$usage_port"'
+
+[tasks.monitor]
+description = "Открыть USB-монитор на 115200 бод"
+usage = 'arg "<port>"'
+run = 'pio device monitor --baud 115200 --port "$usage_port"'
+
+[tasks.index]
+description = "Обновить базу команд для clangd в Zed"
+run = "python3 tools/index.py"
+
+[tasks.diagnostics]
+description = "Собрать прежнюю проверку I²C и кнопки"
+run = "pio run -e diagnostics"

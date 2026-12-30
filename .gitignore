@@ -1,0 +1,9 @@
+.pio/
+compile_commands.json
+.DS_Store
+__pycache__/
+mise.local.toml
+*.sc.bak
+*.sc.lock
+.env
+.env.*
