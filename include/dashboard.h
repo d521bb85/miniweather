@@ -42,10 +42,14 @@ struct Values {
 
     static Values from(const weather::Station &s) {
         Values result;
-        if (s.scd.valid) result.field[co2] = s.ppm;
+        if (s.scd.valid) {
+            result.field[co2] = s.ppm;
+            result.field[humidity] = s.scd.rh;
+        }
         if (s.bosch.valid) {
             result.field[pressure] = s.hPa;
             result.field[temperature] = s.bosch.celsius;
+            // Prefer a valid BME280 reading. A BMP280 has no humidity channel.
             if (s.hasHumidity()) result.field[humidity] = s.bosch.rh;
         }
         return result;

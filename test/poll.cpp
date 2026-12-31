@@ -4,6 +4,7 @@
 #include <Arduino.h>
 #include <SensirionI2cScd4x.h>
 #include "weather.h"
+#include "dashboard.h"
 
 int main() {
     weather::Station s;
@@ -27,17 +28,20 @@ int main() {
     nowMs += 5000;
     weather::poll(s);
     assert(s.bosch.valid && s.scd.valid && s.ppm == 650);
+    assert(s.chip == 0x58 && dashboard::Values::from(s).field[dashboard::humidity] == 45);
     Sensor::ready = false;
     Wire.shortRead = true;
     nowMs += 1000;
     weather::poll(s);
     assert(!s.bosch.valid && s.scd.valid);
+    assert(dashboard::Values::from(s).field[dashboard::humidity] == 45);
     Wire.shortRead = false;
     nowMs += 1000;
     weather::poll(s);
     nowMs += 10000;
     weather::poll(s);
     assert(s.bosch.valid && !s.scd.valid);
+    assert(isnan(dashboard::Values::from(s).field[dashboard::humidity]));
     nowMs += 1000;
     weather::poll(s);
     nowMs += 1000;

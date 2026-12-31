@@ -77,8 +77,33 @@ void testTrends() {
     assert(isnan(estimator.change(5, [](int i) { return i < 4 ? NAN : 100.f; })));
 }
 
+void testHumiditySources() {
+    weather::Station station;
+    assert(station.acceptScd(888, 21, 44));
+    assert(Values::from(station).field[humidity] == 44);
+
+    // The BMP280 supplies temperature and pressure only. RH comes from the SCD41.
+    station.chip = 0x58;
+    assert(station.acceptBosch(26, 995, NAN));
+    auto bmp = Values::from(station);
+    assert(bmp.field[pressure] == 995 && bmp.field[temperature] == 26);
+    assert(bmp.field[humidity] == 44 && bmp.field[co2] == 888);
+    assert(station.acceptScd(901, 22, 44.5f));
+    assert(Values::from(station).field[humidity] == 44.5f);
+
+    // A stale SCD41 reading must not masquerade as current humidity.
+    station.scd.valid = false;
+    const auto unavailable = Values::from(station);
+    assert(isnan(unavailable.field[humidity]) && isnan(unavailable.field[co2]));
+
+    station.chip = 0x60;
+    assert(station.acceptBosch(25, 1001, 48));
+    assert(Values::from(station).field[humidity] == 48);
+}
+
 int main() {
     testTrends();
+    testHumiditySources();
     // A stationary knob cannot oscillate between modes within the 4% gap.
     Selector knob;
     assert(knob.update(0) == co2);
@@ -102,6 +127,7 @@ int main() {
     auto values = Values::from(station);
     assert(values.field[co2] == 888 && values.field[pressure] == 1001);
     assert(values.field[temperature] == 25 && values.field[humidity] == 48);
+
     station.chip = 0x58;
     station.scd.valid = false;
     const auto unavailable = Values::from(station);

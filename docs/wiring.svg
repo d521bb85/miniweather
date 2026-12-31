@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1460" height="892" viewBox="0 0 1460 892">
-<title>Miniweather wiring harness</title>
+<title>Miniweather wiring harness</title><desc>Green wire for GPIO10 (SDA), blue for GPIO11 (SCL) and white for GPIO4 (potentiometer OUT).</desc>
 <rect x="0" y="0" width="1460" height="892" rx="0" fill="#F5F5F0"/>
 <rect x="54" y="48" width="42" height="42" rx="11" fill="#B5EB42"/>
 <circle cx="75" cy="69" r="10" fill="#20302B"/>
@@ -17,8 +17,8 @@
 <text x="178" y="329" font-size="18" font-family="Arial,DejaVu Sans,sans-serif" font-weight="500" fill="#48544E" text-anchor="middle">Super Mini</text>
 <text x="401" y="302" font-size="25" font-family="Arial,DejaVu Sans,sans-serif" font-weight="700" fill="#1E2524" text-anchor="middle">SCD41</text>
 <text x="401" y="329" font-size="18" font-family="Arial,DejaVu Sans,sans-serif" font-weight="500" fill="#48544E" text-anchor="middle">0x62</text>
-<text x="623" y="302" font-size="25" font-family="Arial,DejaVu Sans,sans-serif" font-weight="700" fill="#1E2524" text-anchor="middle">BME280</text>
-<text x="623" y="329" font-size="18" font-family="Arial,DejaVu Sans,sans-serif" font-weight="500" fill="#48544E" text-anchor="middle">0x76</text>
+<text x="623" y="302" font-size="20" font-family="Arial,DejaVu Sans,sans-serif" font-weight="700" fill="#1E2524" text-anchor="middle">BME280 / BMP280</text>
+<text x="623" y="329" font-size="18" font-family="Arial,DejaVu Sans,sans-serif" font-weight="500" fill="#48544E" text-anchor="middle">0x76 or 0x77</text>
 <text x="842" y="302" font-size="25" font-family="Arial,DejaVu Sans,sans-serif" font-weight="700" fill="#FFFFFF" text-anchor="middle">5 pin</text>
 <text x="842" y="329" font-size="18" font-family="Arial,DejaVu Sans,sans-serif" font-weight="500" fill="#E0E5D9" text-anchor="middle">optional</text>
 <text x="1060" y="302" font-size="25" font-family="Arial,DejaVu Sans,sans-serif" font-weight="700" fill="#1E2524" text-anchor="middle">OLED</text>
@@ -64,47 +64,47 @@
 <circle cx="1295" cy="451" r="7" fill="#21252B"/>
 <text x="1295" y="437" font-size="19" font-family="Arial,DejaVu Sans,sans-serif" font-weight="700" fill="#21252B" text-anchor="middle">GND</text>
 <path d="M760 511L925 511" stroke="#C8D1CA" stroke-width="8" stroke-linecap="round"/>
-<path d="M178 511L1060 511" stroke="#087D78" stroke-width="5" stroke-linecap="round"/>
+<path d="M178 511L1060 511" stroke="#147632" stroke-width="5" stroke-linecap="round"/>
 <circle cx="178" cy="511" r="10" fill="#FAFAF7"/>
-<circle cx="178" cy="511" r="7" fill="#087D78"/>
-<text x="178" y="497" font-size="19" font-family="Arial,DejaVu Sans,sans-serif" font-weight="700" fill="#087D78" text-anchor="middle">GPIO10 · SDA</text>
+<circle cx="178" cy="511" r="7" fill="#147632"/>
+<text x="178" y="497" font-size="19" font-family="Arial,DejaVu Sans,sans-serif" font-weight="700" fill="#147632" text-anchor="middle">GPIO10 · SDA</text>
 <circle cx="401" cy="511" r="10" fill="#FAFAF7"/>
-<circle cx="401" cy="511" r="7" fill="#087D78"/>
-<text x="401" y="497" font-size="19" font-family="Arial,DejaVu Sans,sans-serif" font-weight="700" fill="#087D78" text-anchor="middle">SDA</text>
+<circle cx="401" cy="511" r="7" fill="#147632"/>
+<text x="401" y="497" font-size="19" font-family="Arial,DejaVu Sans,sans-serif" font-weight="700" fill="#147632" text-anchor="middle">SDA</text>
 <circle cx="623" cy="511" r="10" fill="#FAFAF7"/>
-<circle cx="623" cy="511" r="7" fill="#087D78"/>
-<text x="623" y="497" font-size="19" font-family="Arial,DejaVu Sans,sans-serif" font-weight="700" fill="#087D78" text-anchor="middle">SDA</text>
+<circle cx="623" cy="511" r="7" fill="#147632"/>
+<text x="623" y="497" font-size="19" font-family="Arial,DejaVu Sans,sans-serif" font-weight="700" fill="#147632" text-anchor="middle">SDA</text>
 <rect x="814" y="493" width="56" height="36" rx="10" fill="#FFFFFF"/>
-<text x="842" y="518" font-size="20" font-family="Arial,DejaVu Sans,sans-serif" font-weight="700" fill="#087D78" text-anchor="middle">3</text>
+<text x="842" y="518" font-size="20" font-family="Arial,DejaVu Sans,sans-serif" font-weight="700" fill="#147632" text-anchor="middle">3</text>
 <circle cx="1060" cy="511" r="10" fill="#FAFAF7"/>
-<circle cx="1060" cy="511" r="7" fill="#087D78"/>
-<text x="1060" y="497" font-size="19" font-family="Arial,DejaVu Sans,sans-serif" font-weight="700" fill="#087D78" text-anchor="middle">SDA</text>
+<circle cx="1060" cy="511" r="7" fill="#147632"/>
+<text x="1060" y="497" font-size="19" font-family="Arial,DejaVu Sans,sans-serif" font-weight="700" fill="#147632" text-anchor="middle">SDA</text>
 <path d="M760 571L925 571" stroke="#C8D1CA" stroke-width="8" stroke-linecap="round"/>
-<path d="M178 571L1060 571" stroke="#305AB3" stroke-width="5" stroke-linecap="round"/>
+<path d="M178 571L1060 571" stroke="#175BBD" stroke-width="5" stroke-linecap="round"/>
 <circle cx="178" cy="571" r="10" fill="#FAFAF7"/>
-<circle cx="178" cy="571" r="7" fill="#305AB3"/>
-<text x="178" y="557" font-size="19" font-family="Arial,DejaVu Sans,sans-serif" font-weight="700" fill="#305AB3" text-anchor="middle">GPIO11 · SCL</text>
+<circle cx="178" cy="571" r="7" fill="#175BBD"/>
+<text x="178" y="557" font-size="19" font-family="Arial,DejaVu Sans,sans-serif" font-weight="700" fill="#175BBD" text-anchor="middle">GPIO11 · SCL</text>
 <circle cx="401" cy="571" r="10" fill="#FAFAF7"/>
-<circle cx="401" cy="571" r="7" fill="#305AB3"/>
-<text x="401" y="557" font-size="19" font-family="Arial,DejaVu Sans,sans-serif" font-weight="700" fill="#305AB3" text-anchor="middle">SCL</text>
+<circle cx="401" cy="571" r="7" fill="#175BBD"/>
+<text x="401" y="557" font-size="19" font-family="Arial,DejaVu Sans,sans-serif" font-weight="700" fill="#175BBD" text-anchor="middle">SCL</text>
 <circle cx="623" cy="571" r="10" fill="#FAFAF7"/>
-<circle cx="623" cy="571" r="7" fill="#305AB3"/>
-<text x="623" y="557" font-size="19" font-family="Arial,DejaVu Sans,sans-serif" font-weight="700" fill="#305AB3" text-anchor="middle">SCL</text>
+<circle cx="623" cy="571" r="7" fill="#175BBD"/>
+<text x="623" y="557" font-size="19" font-family="Arial,DejaVu Sans,sans-serif" font-weight="700" fill="#175BBD" text-anchor="middle">SCL</text>
 <rect x="814" y="553" width="56" height="36" rx="10" fill="#FFFFFF"/>
-<text x="842" y="578" font-size="20" font-family="Arial,DejaVu Sans,sans-serif" font-weight="700" fill="#305AB3" text-anchor="middle">4</text>
+<text x="842" y="578" font-size="20" font-family="Arial,DejaVu Sans,sans-serif" font-weight="700" fill="#175BBD" text-anchor="middle">4</text>
 <circle cx="1060" cy="571" r="10" fill="#FAFAF7"/>
-<circle cx="1060" cy="571" r="7" fill="#305AB3"/>
-<text x="1060" y="557" font-size="19" font-family="Arial,DejaVu Sans,sans-serif" font-weight="700" fill="#305AB3" text-anchor="middle">SCL</text>
-<path d="M760 631L925 631" stroke="#C8D1CA" stroke-width="8" stroke-linecap="round"/>
-<path d="M178 631L1295 631" stroke="#8C449D" stroke-width="5" stroke-linecap="round"/>
-<circle cx="178" cy="631" r="10" fill="#FAFAF7"/>
-<circle cx="178" cy="631" r="7" fill="#8C449D"/>
-<text x="178" y="617" font-size="19" font-family="Arial,DejaVu Sans,sans-serif" font-weight="700" fill="#8C449D" text-anchor="middle">GPIO4</text>
+<circle cx="1060" cy="571" r="7" fill="#175BBD"/>
+<text x="1060" y="557" font-size="19" font-family="Arial,DejaVu Sans,sans-serif" font-weight="700" fill="#175BBD" text-anchor="middle">SCL</text>
+<path d="M178 631L1295 631" stroke="#606B76" stroke-width="9" stroke-linecap="round"/>
+<path d="M178 631L1295 631" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+<circle cx="178" cy="631" r="10" fill="#606B76"/>
+<circle cx="178" cy="631" r="7" fill="#FFFFFF"/>
+<text x="178" y="617" font-size="19" font-family="Arial,DejaVu Sans,sans-serif" font-weight="700" fill="#26343D" text-anchor="middle">GPIO4</text>
 <rect x="814" y="613" width="56" height="36" rx="10" fill="#FFFFFF"/>
-<text x="842" y="638" font-size="20" font-family="Arial,DejaVu Sans,sans-serif" font-weight="700" fill="#8C449D" text-anchor="middle">5</text>
-<circle cx="1295" cy="631" r="10" fill="#FAFAF7"/>
-<circle cx="1295" cy="631" r="7" fill="#8C449D"/>
-<text x="1295" y="617" font-size="19" font-family="Arial,DejaVu Sans,sans-serif" font-weight="700" fill="#8C449D" text-anchor="middle">OUT</text>
+<text x="842" y="638" font-size="20" font-family="Arial,DejaVu Sans,sans-serif" font-weight="700" fill="#26343D" text-anchor="middle">5</text>
+<circle cx="1295" cy="631" r="10" fill="#606B76"/>
+<circle cx="1295" cy="631" r="7" fill="#FFFFFF"/>
+<text x="1295" y="617" font-size="19" font-family="Arial,DejaVu Sans,sans-serif" font-weight="700" fill="#26343D" text-anchor="middle">OUT</text>
 <text x="54" y="732" font-size="18" font-family="Arial,DejaVu Sans,sans-serif" font-weight="700" fill="#525C58" text-anchor="start">01    CASE</text>
 <text x="54" y="770" font-size="21" font-family="Arial,DejaVu Sans,sans-serif" font-weight="600" fill="#1E2524" text-anchor="start">Insulate the four splices with heat shrink.</text>
 <text x="54" y="801" font-size="20" font-family="Arial,DejaVu Sans,sans-serif" font-weight="500" fill="#1E2524" text-anchor="start">Each joins the ESP, both sensors and the panel.</text>
